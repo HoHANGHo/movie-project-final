@@ -5,7 +5,7 @@ const path = require('path');
 const fs = require('fs'); // 파일 저장용
 
 const app = express();
-const PORT = 4000;
+const PORT = process.env.PORT || 4000;
 
 app.use(cors());
 app.use(express.json());
