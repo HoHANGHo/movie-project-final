@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1765134328002,
+    "movieTitle": "인터스텔라",
+    "rating": 4,
+    "review": "시공간을 초월한 부녀의 끈끈한 사랑이 돋보이는 SF영화다",
+    "imageName": "INTERSTELLAR.jpg",
+    "genre": "SF",
+    "watchStatus": "watched",
+    "isSpoiler": false,
+    "isFavorite": false
+  },
+  {
+    "id": 1765134562690,
+    "movieTitle": "주토피아2",
+    "rating": 0,
+    "review": "주토피아를 개인적으로 재밌게봐서 2도 기대가 된다",
+    "imageName": "Zootopia 2.jpg",
+    "genre": "애니",
+    "watchStatus": "planning",
+    "isSpoiler": false,
+    "isFavorite": false
+  },
+  {
+    "id": 1765134671071,
+    "movieTitle": "퍼시픽림",
+    "rating": 5,
+    "review": "첫4D영화이자 처음으로 시리즈를 찾아본 영화다.\n사령관 스탁커가 스트라이커 유레카를 타고 자폭을 한 장면은 계속 기억에 남는다",
+    "imageName": "PACIFIC RIM.jpg",
+    "genre": "액션",
+    "watchStatus": "watched",
+    "isSpoiler": true,
+    "isFavorite": true
+  },
+  {
+    "id": 1765134724051,
+    "movieTitle": "너의 이름은",
+    "rating": 3,
+    "review": "학교에서 다같이 보다가 점심시간이 끝나서 보다 말았던 기억이 있다",
+    "imageName": "Your Name.jpg",
+    "genre": "애니",
+    "watchStatus": "dropped",
+    "isSpoiler": false,
+    "isFavorite": false
+  },
+  {
+    "id": 1765134840117,
+    "movieTitle": "날씨의 아이",
+    "rating": 5,
+    "review": "영화를 보러가는 길은 먹구름이 잔뜩 낀 비가 오는 날씨였지만, 영화를 보고 나왔을 땐 매미가 울고, 햇빛이 매우 강하게 내리쬐는 날씨였는데, 영화랑 현실이 구분이 안돼서 온몸에 소름이 돋았다.\n",
+    "imageName": "Weathering With You.jpg",
+    "genre": "애니",
+    "watchStatus": "watched",
+    "isSpoiler": false,
+    "isFavorite": true
+  }
+]

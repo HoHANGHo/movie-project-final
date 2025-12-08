@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": [
+        "backend/src/main/java/com/example/demo",
+        "backend/src/main/java/com/example/movie"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.compile.nullAnalysis.mode": "automatic"
+}
